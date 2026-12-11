@@ -17,3 +17,8 @@ updates:
       npm-minor-and-patch:
         patterns: ["*"]
         update-types: [minor, patch]
+    ignore:
+      # Next.js can't load TypeScript 7 yet: the build stops when Next reads
+      # the TypeScript config. Lift this once Next supports it.
+      - dependency-name: typescript
+        versions: [">=7"]
