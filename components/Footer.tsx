@@ -36,7 +36,7 @@ function FooterColumn({
 }) {
   return (
     <div>
-      <h3 className="mb-4 text-xs font-semibold uppercase tracking-wider text-[var(--knit-fg-faint)]">
+      <h3 className="mb-4 text-xs font-semibold uppercase tracking-wider text-(--knit-fg-faint)">
         {heading}
       </h3>
       <div className="space-y-2.5">
@@ -95,10 +95,10 @@ export default function Footer() {
             <FooterColumn heading="Social" links={socialLinks} />
 
             <div>
-              <h3 className="mb-4 text-xs font-semibold uppercase tracking-wider text-[var(--knit-fg-faint)]">
+              <h3 className="mb-4 text-xs font-semibold uppercase tracking-wider text-(--knit-fg-faint)">
                 Contact
               </h3>
-              <div className="space-y-2.5 text-sm text-[var(--knit-fg-subtle)]">
+              <div className="flex flex-col gap-2.5 text-sm text-(--knit-fg-subtle)">
                 <p className="font-medium">business@useknit.io</p>
                 <p className="leading-relaxed">
                   Knit Business Financial Services Ltd.
@@ -111,12 +111,12 @@ export default function Footer() {
             </div>
           </div>
 
-          <div className="mt-10 block items-center justify-between border-y border-[var(--knit-border)] py-6 md:flex">
+          <div className="mt-10 block items-center justify-between border-y border-(--knit-border) py-6 md:flex">
             <div>
-              <h3 className="text-xs font-semibold uppercase tracking-wider text-[var(--knit-fg)]">
+              <h3 className="text-xs font-semibold uppercase tracking-wider text-(--knit-fg)">
                 Subscribe to our newsletter
               </h3>
-              <p className="mt-1 text-sm text-[var(--knit-fg-subtle)]">
+              <p className="mt-1 text-sm text-(--knit-fg-subtle)">
                 A monthly digest of the latest news, articles, and resources.
               </p>
             </div>
@@ -135,7 +135,7 @@ export default function Footer() {
                   onChange={(e) => setEmail(e.target.value)}
                   required
                   placeholder="Enter your email address"
-                  className="h-12 w-full rounded-xl border border-[var(--knit-border-strong)] bg-[var(--knit-bg)] px-4 text-sm text-[var(--knit-fg)] outline-none transition-colors placeholder:text-[var(--knit-fg-faint)] focus:border-[#4C38CB] focus:ring-1 focus:ring-[#4C38CB] md:w-80"
+                  className="h-12 w-full rounded-xl border border-(--knit-border-strong) bg-(--knit-bg) px-4 text-sm text-(--knit-fg) outline-hidden transition-colors placeholder:text-(--knit-fg-faint) focus:border-[#4C38CB] focus:ring-1 focus:ring-[#4C38CB] md:w-80"
                 />
                 {status && (
                   <p className="mt-1 text-xs font-medium text-red-600 dark:text-red-400">
@@ -174,7 +174,7 @@ export default function Footer() {
               />
             </div>
 
-            <p className="max-w-lg text-center text-xs leading-relaxed text-[var(--knit-fg-faint)] md:text-right">
+            <p className="max-w-lg text-center text-xs leading-relaxed text-(--knit-fg-faint) md:text-right">
               © KNIT BUSINESS FINANCIAL SERVICES LIMITED is duly registered by
               the Financial Transactions and Reports Analysis Centre of Canada
               (FINTRAC) as a Money Service Business (C100000256)
