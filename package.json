@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "description": "Knit Docs",
   "scripts": {
-    "dev": "node scripts/generate-llms.mjs && next dev",
-    "build": "node scripts/generate-llms.mjs && next build",
+    "dev": "node scripts/generate-llms.mjs && next dev --webpack",
+    "build": "node scripts/generate-llms.mjs && next build --webpack",
     "start": "next start",
     "llms": "node scripts/generate-llms.mjs"
   },
@@ -22,7 +22,7 @@
     "@sendgrid/mail": "^8.1.5",
     "axios": "^1.22.0",
     "browserslist": "^4.29.6",
-    "next": "^13.0.6",
+    "next": "^16.5.0",
     "nextra": "^2.13.4",
     "nextra-theme-docs": "^2.13.4",
     "react": "^18.2.0",
